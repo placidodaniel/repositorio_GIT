@@ -78,6 +78,6 @@ public class Main {
     // Declara o método exercicio01 que exibe uma mensagem simples
     static void exercicio01() {
         // Exibe a mensagem "Olá mundo!" na tela
-        System.out.println("Olá mundo!");
+        System.out.println("Olá mundo! Ola Teste Daniel");
     }
 }
